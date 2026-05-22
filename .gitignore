@@ -1,0 +1,30 @@
+# Dependencies
+node_modules
+
+# IDE
+.idea
+.vscode
+
+# Environment
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Build
+dist
+build
+
+# Temp / DB
+tmp
+*.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.dbvc
